@@ -30,6 +30,7 @@ https://preview-krypttax-website-kzmiyequ79liq27uu79s.vusercontent.net/
 
 
 # Folder Structure
+
 KryptTax/
 ├── app/                  # Main routes and layout
 │   ├── page.tsx
